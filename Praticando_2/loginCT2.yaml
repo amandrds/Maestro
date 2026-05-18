@@ -1,0 +1,11 @@
+appId: com.qazandoqafood # Identifica a aplicação a ser aberta no emulador 
+---
+- launchApp # Abrir a app 
+- tapOn: # Clicar no elemento 
+    id: "email"
+- inputText: "teste@teste.com" # Digita o email
+- tapOn:
+    id: "password"
+- inputText: 123456 # Digita a senha
+- tapOn: "login-button" # Clica no botão Entrar
+- scroll

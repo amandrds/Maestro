@@ -1,0 +1,32 @@
+appId: com.qazandoqafood
+---
+- runFlow: loginCT2.yaml # Executa outro fluxo 
+- tapOn: "Selecione seu endereço..."  # Clica no texto para escolher o endereço
+- tapOn: "PERMITIR"  # Clica no botão de permissão do sistema (localização/permissões)
+- tapOn: "Nonno Bepe Pizzaria"  # Seleciona o restaurante na lista
+- tapOn: "Pizza quatro queijos"  # Clica no item
+- tapOn:
+    point: "95%,44%"  # Clique por coordenadas (posição fixa no ecrã) 
+- scroll
+- tapOn:
+    id: "item-title"
+    index: 4  # Clica no 5º elemento da lista com id "item-title" (index começa em 0)
+- tapOn: "Pizza de pepperoni"  # clica diretamente no texto "Pizza de pepperoni"
+- tapOn:
+    point: "95%, 44%"  # clique por coordenadas (Adicionar ao carrinho)
+- scroll
+- tapOn: "Coca cola lata" # seleciona bebida
+- tapOn:
+    point: "95%,49%"  # clique por coordenadas (Adicionar ao carrinho)
+- tapOn:
+    id: "open-cart-button" # abre o carrinho de compras
+- tapOn: "CONFIRMAR PEDIDO" # confirma o pedido no checkout
+- scroll
+- tapOn: "Cartão de crédito" # seleciona método de pagamento
+- tapOn:
+    point: "11%,56%" 
+- tapOn: "FAZER PEDIDO" # finaliza o pedido
+- tapOn: "Pedido realizado"  # valida que o pedido foi concluído
+- scroll
+- tapOn:
+    point: "6%,6%"  # clique no canto superior esquerdo (Botão voltar/fechar)
